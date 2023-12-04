@@ -2,4 +2,5 @@
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/aa331f22-6c49-4997-b9b3-620e3ad95ea7)
 
-![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/56a5e2a0-7f85-4b3f-9232-31487e1c056c)
+![plot](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/0bea1323-4a2d-47f4-ae68-c27a2f989bf1)
+
