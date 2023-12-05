@@ -5,8 +5,8 @@ This dataset provides information on three key metrics related to labor rights a
    - The data shows slight fluctuations in union density but generally indicates that around 10% of the workforce was unionized during these years.
 
 2. **National Compliance with Labour Rights**: 
-   - This metric likely measures how well a country adheres to international labor standards or its own labor laws, though the exact scale and methodology for this measurement aren't specified in the dataset. Higher values suggest better compliance.
-   - Over the years, there has been a gradual increase in this metric, suggesting improvements in labor rights compliance in the United States during this period.
+   - This metric likely measures how well a country adheres to international labor standards or its own labor laws, though the exact scale and methodology for this measurement aren't specified in the dataset. Lower values suggest better compliance.
+   - Over the years, there has been a gradual increase in this metric, suggesting a decline in labor rights compliance in the United States during this period.
 
 3. **Collective Bargaining Coverage**: 
    - This indicates the percentage of workers covered by collective bargaining agreements, regardless of whether they are union members. These agreements are typically negotiated by unions and can include wages, working hours, and other working conditions.
@@ -19,6 +19,8 @@ This dataset provides information on three key metrics related to labor rights a
 - The improvement in National Compliance with Labour Rights could reflect policy changes, enforcement of labor laws, or other socio-economic factors influencing labor rights in the U.S.
 
 Overall, this dataset provides a snapshot of the state of unionization and labor rights in the United States over these years, offering a basis for understanding trends in the labor market and potentially informing policy and labor relations discussions.
+
+
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/1eb50032-5d98-46d8-a36c-1126c7477082)
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/aa331f22-6c49-4997-b9b3-620e3ad95ea7)
