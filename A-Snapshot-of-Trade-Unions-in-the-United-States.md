@@ -63,10 +63,6 @@ The analysis encompasses data structuring, computation of descriptive statistics
 - A moderate negative correlation (-0.65) was observed between Union Density and National Compliance with Labour Rights, implying that higher unionization might be associated with better labor rights compliance.
 - Weak positive correlations exist between Union Density and Collective Bargaining Coverage (0.38), and National Compliance with Labour Rights and Collective Bargaining Coverage (0.26).
 
-#### Conclusions
-
-The analysis uncovers a consistent yet modest union presence in the U.S. labor market, alongside a concerning trend of declining compliance with labor rights. The correlations hint at nuanced interactions between unionization, labor rights adherence, and collective bargaining coverage. It's important to note that correlation does not imply causation.
-
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/900f222b-e513-40e6-ae25-37c87bab5f53)
 
@@ -74,3 +70,6 @@ The analysis uncovers a consistent yet modest union presence in the U.S. labor m
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/cab5d830-2d60-49eb-80f3-ac22ffa3696e)
 
+#### Conclusions
+
+The analysis uncovers a consistent yet modest union presence in the U.S. labor market, alongside a concerning trend of declining compliance with labor rights. The correlations hint at nuanced interactions between unionization, labor rights adherence, and collective bargaining coverage. It's important to note that correlation does not imply causation.
