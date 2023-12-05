@@ -1,4 +1,4 @@
-This dataset provides information on three key metrics related to labor rights and union activities in the United States over six years, from 2015 to 2020. Each metric offers insights into different aspects of the labor environment during this period. Let's delve deeper into each of these metrics:
+This dataset provides information on three key metrics related to labor rights and union activities in the United States over a span of six years, from 2015 to 2020. Each metric offers insights into different aspects of the labor environment during this period. Let's delve deeper into each of these metrics:
 
 1. **Union Density**: 
    - This represents the percentage of workers who are union members. Union density can be an indicator of the strength and influence of labor unions within the labor market. Higher union density often suggests stronger bargaining power for workers, potentially leading to better wages and working conditions.
