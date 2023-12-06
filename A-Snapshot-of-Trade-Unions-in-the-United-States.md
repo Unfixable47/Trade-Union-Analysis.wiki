@@ -65,7 +65,7 @@ The analysis encompasses data structuring, computation of descriptive statistics
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/202fece8-dbce-443e-8712-504535d395cb)
 
-![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/981b5e64-8502-4404-9ad5-2882cd9cda60)
+![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/0b1aa8bf-51a1-42da-9ecc-bd0b3383b4ef)
 
 #### Conclusions
 
