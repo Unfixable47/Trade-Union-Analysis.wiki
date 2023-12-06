@@ -16,6 +16,14 @@ The collective bargaining coverage rate represents the share of workers covered 
 
   from [stata](https://stats.oecd.org/Index.aspx?DataSetCode=CBC)
 
+### The International Labor Organization (ILO)
+
+The International Labour Organization (ILO) is devoted to promoting social justice and internationally recognized human and labour rights, pursuing its founding mission that social justice is essential to universal and lasting peace.
+
+The only tripartite U.N. agency, the ILO brings together governments, employers and workers representatives of [187 Member States ](https://www.ilo.org/public/english/standards/relm/country.htm), to set labour standards, develop policies and devise programmes promoting decent work for all women and men.
+
+Today, the [ILO's Decent Work agenda ](https://www.ilo.org/global/topics/decent-work/lang--en/index.htm) helps advance the economic and working conditions that give all workers, employers and governments a stake in lasting peace, prosperity and progress.
+
 ## Small Multiple Line Graph Union Density.
 
 Union Density is the measure of the amount of employees within a country's industries who are members of a union. The graphs below show union density throughout 4 to 5 years. 
