@@ -34,12 +34,6 @@ Overall, this dataset provides a snapshot of the state of unionization and labor
 
 This report provides an in-depth analysis of key labor metrics in the United States from 2000 to 2020, focusing on Union Density, National Compliance with Labour Rights, and Collective Bargaining Coverage. Notably, in the context of this dataset, a higher score in National Compliance with Labour Rights indicates lower compliance with labor standards, which is a critical factor in interpreting the trends and correlations.
 
-#### Data Overview
-
-- **Union Density**: Percentage of the workforce that is unionized.
-- **National Compliance with Labour Rights**: A metric indicating compliance with labor rights, where a higher score signifies lower compliance.
-- **Collective Bargaining Coverage**: Proportion of workers covered by collective bargaining agreements.
-
 #### Methodology
 
 The analysis encompasses data structuring, computation of descriptive statistics, trend analysis over the years, and correlation assessment among the metrics.
@@ -63,9 +57,15 @@ The analysis encompasses data structuring, computation of descriptive statistics
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/dd500e41-6ae3-4584-8b8b-88e8112b5096)
 
+- **Union Density**: Percentage of the workforce that is unionized.
+
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/ebc2b1cb-43f7-46ff-b92c-4e019f64eac4)
 
+- **Collective Bargaining Coverage**: Proportion of workers covered by collective bargaining agreements.
+
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/3e57b483-d434-400b-b2c7-104e95d0a1fb)
+
+- **National Compliance with Labour Rights**: A metric indicating compliance with labor rights, where a higher score signifies lower compliance.
 
 #### Conclusions
 
