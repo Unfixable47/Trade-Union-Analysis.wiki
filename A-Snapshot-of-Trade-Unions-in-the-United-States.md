@@ -41,22 +41,28 @@ Overall, this dataset provides a snapshot of the state of unionization and labor
 
 The analysis encompasses data structuring, computation of descriptive statistics, trend analysis over the years, and correlation assessment among the metrics.
 
+
+
 #### Descriptive Statistics (2015-2020)
 
 - **Union Density**: Averaged at 10.24%, showing minimal annual variation.
 - **National Compliance with Labour Rights**: Average score of 2.87, indicating fluctuating levels of compliance.
 - **Collective Bargaining Coverage**: Maintained a relatively stable average of 11.77%.
 
-#### Trend Analysis
 
-- **Union Density**: Displayed slight variations annually, indicative of a relatively steady unionization rate.
-- **National Compliance with Labour Rights**: Revealed an increasing trend in scores, suggesting a decline in compliance with labor rights over these years.
-- **Collective Bargaining Coverage**: Exhibited minor fluctuations, indicating a consistent level of coverage.
 
 #### Correlation Analysis
 
 - A moderate negative correlation (-0.65) was observed between Union Density and National Compliance with Labour Rights, implying that higher unionization might be associated with better labor rights compliance.
 - Weak positive correlations exist between Union Density and Collective Bargaining Coverage (0.38), and National Compliance with Labour Rights and Collective Bargaining Coverage (0.26).
+
+
+
+#### Trend Analysis
+
+- **Union Density**: Displayed slight variations annually, indicative of a relatively steady unionization rate.
+- **National Compliance with Labour Rights**: Revealed an increasing trend in scores, suggesting a decline in compliance with labor rights over these years.
+- **Collective Bargaining Coverage**: Exhibited minor fluctuations, indicating a consistent level of coverage.
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/dd500e41-6ae3-4584-8b8b-88e8112b5096)
 
