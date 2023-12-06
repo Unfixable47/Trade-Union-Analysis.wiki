@@ -1,3 +1,7 @@
+#### Executive Summary
+
+This report provides an in-depth analysis of key labor metrics in the United States from 2000 to 2020, focusing on Union Density, National Compliance with Labour Rights, and Collective Bargaining Coverage. Notably, in the context of this dataset, a higher score in National Compliance with Labour Rights indicates lower compliance with labor standards, which is a critical factor in interpreting the trends and correlations.
+
 This dataset provides information on three key metrics related to labor rights and union activities in the United States over a span of six years, from 2015 to 2020. Each metric offers insights into different aspects of the labor environment during this period. Let's delve deeper into each of these metrics:
 
 
@@ -33,9 +37,6 @@ Overall, this dataset provides a snapshot of the state of unionization and labor
 
 ### Analysis of Labor Rights and Union Metrics in the United States (2015-2020)
 
-#### Executive Summary
-
-This report provides an in-depth analysis of key labor metrics in the United States from 2000 to 2020, focusing on Union Density, National Compliance with Labour Rights, and Collective Bargaining Coverage. Notably, in the context of this dataset, a higher score in National Compliance with Labour Rights indicates lower compliance with labor standards, which is a critical factor in interpreting the trends and correlations.
 
 #### Methodology
 
