@@ -22,11 +22,11 @@ This dataset provides information on three key metrics related to labor rights a
 
 Overall, this dataset provides a snapshot of the state of unionization and labor rights in the United States over these years, offering a basis for understanding trends in the labor market and potentially informing policy and labor relations discussions.
 
-![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/7adfd6ac-bdd6-40c9-853e-1011c342350a)
+![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/542413ef-402e-45db-a66c-c6c1e5de8c2c)
 
-![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/1edd5421-2fcc-4380-a69f-ad14556c619b)
+![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/804aeb6f-3b17-4739-bd4c-54d80088ef13)
 
-![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/e0fde1b0-01cf-44bc-ad92-83a4775044e3)
+![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/5676e618-3613-41e6-bdc5-169c13e52030)
 
 
 ### Analysis of Labor Rights and Union Metrics in the United States (2015-2020)
