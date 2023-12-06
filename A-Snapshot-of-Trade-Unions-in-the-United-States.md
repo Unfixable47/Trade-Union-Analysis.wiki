@@ -26,7 +26,7 @@ Overall, this dataset provides a snapshot of the state of unionization and labor
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/804aeb6f-3b17-4739-bd4c-54d80088ef13)
 
-![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/5676e618-3613-41e6-bdc5-169c13e52030)
+![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/ded4df12-8d7e-4d5d-ab8d-ff1844a0b7d8)
 
 
 ### Analysis of Labor Rights and Union Metrics in the United States (2015-2020)
