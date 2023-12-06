@@ -69,4 +69,4 @@ The analysis encompasses data structuring, computation of descriptive statistics
 
 #### Conclusions
 
-The analysis uncovers a consistent yet modest union presence in the U.S. labor market, alongside a concerning trend of declining compliance with labor rights. The correlations hint at nuanced interactions between unionization, labor rights adherence, and collective bargaining coverage. It's important to note that correlation does not imply causation.
+The analysis uncovers a consistent yet modest union presence in the U.S. labor market, alongside a concerning trend of declining compliance with labor rights. The correlations hint at nuanced interactions between unionization, labor rights adherence, and collective bargaining coverage.
