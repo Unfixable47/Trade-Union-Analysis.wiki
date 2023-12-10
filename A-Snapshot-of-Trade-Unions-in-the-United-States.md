@@ -21,12 +21,12 @@ Overall, this dataset provides a snapshot of the state of unionization and labor
 
 2. **Collective Bargaining Coverage**: 
    - This indicates the percentage of workers covered by collective bargaining agreements, regardless of whether they are union members. These agreements are typically negotiated by unions and can include wages, working hours, and other working conditions.
-   - The data shows a range between 10.5% and 12.1%, suggesting a relatively stable coverage rate.
+   - The data shows a range between 12% and 10%  over time suggesting a declining unionization rate.
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/1b5bebaa-c5aa-4308-83b4-77b7f417c6e5)
 
 3. **National Compliance with Labour Rights**: 
-   - This metric likely measures how well a country adheres to international labor standards or its own labor laws, though the exact scale and methodology for this measurement aren't specified in the dataset. Lower values suggest better compliance.
+   - This metric likely measures how well a country adheres to international labor standards, Lower values suggest better compliance.
    - Over the years, there has been a gradual increase in this metric, suggesting a decline in labor rights compliance in the United States during this period.
 
 ![image](https://github.com/Unfixable47/Trade-Union-Analysis/assets/137025578/7dc53b26-6eaf-4563-975b-98b0aa8b9874)
