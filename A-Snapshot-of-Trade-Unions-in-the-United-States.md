@@ -45,9 +45,27 @@ The analysis encompasses data structuring, computation of descriptive statistics
 
 #### Descriptive Statistics (2015-2020)
 
-- **Union Density**: Averaged at 10.24%, showing minimal annual variation.
-- **National Compliance with Labour Rights**: Average score of 2.87, indicating fluctuating levels of compliance.
-- **Collective Bargaining Coverage**: Maintained a relatively stable average of 11.77%.
+    Union Density
+        Mean: 10.24%
+        Standard Deviation: 0.26%
+        Minimum: 9.85%
+        Median: 10.28%
+        Maximum: 10.63%
+
+    National Compliance with Labour Rights
+        Mean: 2.87 (on a scale)
+        Standard Deviation: 0.18
+        Minimum: 2.72
+        Median: 2.81
+        Maximum: 3.08
+
+    Collective Bargaining Coverage
+        Mean: 11.77%
+        Standard Deviation: 0.22%
+        Minimum: 11.50%
+        Median: 11.75%
+        Maximum: 12.10%
+
 
 
 
